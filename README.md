@@ -65,7 +65,9 @@ This Power BI dashboard investigates the causes and scale of airline delays acro
 - Filtering by individual airports allows targeted analysis of underperforming hubs
 
 ---
+<img width="939" height="521" alt="Screenshot 2026-06-02 171457" src="https://github.com/user-attachments/assets/c2ffb754-100f-4391-bf65-bf14b661543b" />
 
+---
 ## 👤 Author
 
 **Nwajiobi Onyedikachi**
